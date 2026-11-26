@@ -1,0 +1,35 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#FAF9F6] text-zinc-900 transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-zinc-950 text-zinc-200;
+  }
+
+  .bg-white {
+    @apply dark:bg-zinc-900;
+  }
+
+  .border-zinc-300 {
+    @apply dark:border-zinc-800;
+  }
+
+  .border-zinc-200 {
+    @apply dark:border-zinc-800/50;
+  }
+}
+
+/* Dark mode Leaflet popups */
+.dark .leaflet-popup-content-wrapper {
+  @apply bg-zinc-900 text-zinc-200 border border-zinc-700 rounded-none shadow-xl;
+}
+.dark .leaflet-popup-tip {
+  @apply bg-zinc-900;
+}
